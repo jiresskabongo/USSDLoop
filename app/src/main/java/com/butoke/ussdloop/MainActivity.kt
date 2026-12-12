@@ -62,7 +62,7 @@ class MainActivity : Activity() {
             hint = "Code USSD"
             setText("*4040*11#")
             textSize = 18f
-            singleLine = true
+            setSingleLine(true)
         }
         intervalInput = EditText(this).apply {
             hint = "Intervalle en secondes (minimum 30)"
